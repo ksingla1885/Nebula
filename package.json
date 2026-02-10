@@ -1,0 +1,22 @@
+{
+  "name": "nebula-ai-landing-page",
+  "version": "1.0.0",
+  "description": "Next generation AI generation platform for startups.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "landing-page",
+    "ai",
+    "threejs",
+    "netlify"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}

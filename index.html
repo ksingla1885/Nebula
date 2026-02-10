@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nebula AI - The Future of Intelligence</title>
+    <meta name="description"
+        content="Next generation AI generation platform for startups. Build, scale, and innovate faster with intelligent automation.">
+    <meta name="keywords" content="AI, Artificial Intelligence, SaaS, Startup, Tech, Three.js, Generative AI">
+    <meta name="author" content="Nebula AI Inc.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://nebula-ai.netlify.app/">
+    <meta property="og:title" content="Nebula AI - The Future of Intelligence">
+    <meta property="og:description"
+        content="Next generation AI generation platform for startups. Build, scale, and innovate faster with intelligent automation.">
+    <meta property="og:image" content="https://nebula-ai.netlify.app/og-image.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://nebula-ai.netlify.app/">
+    <meta property="twitter:title" content="Nebula AI - The Future of Intelligence">
+    <meta property="twitter:description"
+        content="Next generation AI generation platform for startups. Build, scale, and innovate faster with intelligent automation.">
+    <meta property="twitter:image" content="https://nebula-ai.netlify.app/og-image.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- 3D & Animation Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+
+    <!-- Favicon -->
+    <link rel="icon" href="https://fav.farm/🚀" />
+    <link rel="apple-touch-icon" href="https://fav.farm/🚀" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="noise-overlay"></div>
+    <div class="grid-background"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="ph-fill ph-brain"></i>
+                <span>Nebula AI</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How it Works</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#pricing">Pricing</a>
+            </div>
+            <a href="#pricing" class="btn btn-primary">Get Started</a>
+            <button class="mobile-menu-btn">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-content reveal">
+                <div class="badge">
+                    <span>✨ New Feature Layout 2.0 is out!</span>
+                </div>
+                <h1>Unlock the Power of <br><span class="gradient-text">Generative AI</span></h1>
+                <p class="hero-desc">
+                    Transform your workflow with our advanced AI engine. Build, scale, and innovate faster than ever
+                    before with intelligent automation.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#pricing" class="btn btn-primary btn-lg">Start Free Trial</a>
+                    <a href="#how-it-works" class="btn btn-secondary btn-lg">
+                        <i class="ph-fill ph-play-circle"></i> Watch Demo
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>10k+</h3>
+                        <p>Active Users</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>99.9%</h3>
+                        <p>Uptime</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>500+</h3>
+                        <p>Companies</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual reveal delay-200">
+                <div id="hero-3d-scene" class="hero-canvas-container"></div>
+                <div class="floating-card card-1">
+                    <i class="ph-duotone ph-lightning"></i>
+                    <div>
+                        <h4>Fast Processing</h4>
+                        <p>0.2s latency response</p>
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="ph-duotone ph-shield-check"></i>
+                    <div>
+                        <h4>Enterprise Secure</h4>
+                        <p>SOC2 Compliant</p>
+                    </div>
+                </div>
+                <div class="floating-card card-3">
+                    <i class="ph-duotone ph-chart-line-up"></i>
+                    <div>
+                        <h4>Analytics</h4>
+                        <p>Real-time insights</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Supercharge your workflow</h2>
+                <p>Everything you need to build the next generation of applications.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card reveal delay-100">
+                    <div class="icon-box">
+                        <i class="ph-duotone ph-cpu"></i>
+                    </div>
+                    <h3>Advanced Models</h3>
+                    <p>Access state-of-the-art LLMs with a single API key. Switch between models instantly.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card reveal delay-200">
+                    <div class="icon-box">
+                        <i class="ph-duotone ph-lightning"></i>
+                    </div>
+                    <h3>Real-time Processing</h3>
+                    <p>Experience near-zero latency with our globally distributed edge network.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card reveal delay-300">
+                    <div class="icon-box">
+                        <i class="ph-duotone ph-lock-key"></i>
+                    </div>
+                    <h3>Enterprise Security</h3>
+                    <p>Bank-grade encryption and SOC2 Type II compliance for your data handling.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card reveal delay-100">
+                    <div class="icon-box">
+                        <i class="ph-duotone ph-code"></i>
+                    </div>
+                    <h3>Developer First</h3>
+                    <p>Comprehensive SDKs, typed APIs, and excellent documentation for builders.</p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card reveal delay-200">
+                    <div class="icon-box">
+                        <i class="ph-duotone ph-chart-bar"></i>
+                    </div>
+                    <h3>Deep Analytics</h3>
+                    <p>Monitor usage, costs, and performance metrics in real-time dashboards.</p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card reveal delay-300">
+                    <div class="icon-box">
+                        <i class="ph-duotone ph-users"></i>
+                    </div>
+                    <h3>Team Collaboration</h3>
+                    <p>Built-in tools for teams to share prompts, fine-tunes, and experiments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="section bg-dim">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>How it works</h2>
+                <p>Start integrating powerful AI in minutes, not days.</p>
+            </div>
+
+            <div class="steps-container">
+                <div class="step-item reveal">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Connect your Data</h3>
+                        <p>Upload your documents or connect your existing database sources securely.</p>
+                    </div>
+                </div>
+                <div class="step-line"></div>
+                <div class="step-item reveal delay-200">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Configure Model</h3>
+                        <p>Select the best model for your use case and fine-tune parameters easily.</p>
+                    </div>
+                </div>
+                <div class="step-line"></div>
+                <div class="step-item reveal delay-400">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Deploy API</h3>
+                        <p>Get a production-ready API endpoint instanty to use in your applications.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Loved by innovators</h2>
+                <p>See what builders are saying about Nebula AI.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal delay-100">
+                    <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                    <p>"Nebula AI transformed how we build products. The latency is incredible and the API is a joy to
+                        use. Absolutely game changing for our startup."</p>
+                    <div class="user-info">
+                        <div class="avatar">SJ</div>
+                        <div>
+                            <h4>Sarah Jenkins</h4>
+                            <span>CTO at TechFlow</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal delay-200">
+                    <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                    <p>"The security features gave us the confidence to deploy AI in our enterprise environment. Best in
+                        class support team as well."</p>
+                    <div class="user-info">
+                        <div class="avatar">MD</div>
+                        <div>
+                            <h4>Mark Davis</h4>
+                            <span>Lead Engineer at CorpData</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal delay-300">
+                    <div class="quote-icon"><i class="ph-fill ph-quotes"></i></div>
+                    <p>"I've tried every AI platform out there. Nothing comes close to the ease of use and performance
+                        of Nebula. Highly recommended."</p>
+                    <div class="user-info">
+                        <div class="avatar">AL</div>
+                        <div>
+                            <h4>Alex Lee</h4>
+                            <span>Indie Hacker</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Simple, transparent pricing</h2>
+                <p>Start free, scale as you grow. No hidden fees.</p>
+            </div>
+
+            <div class="pricing-grid">
+                <!-- Plan 1 -->
+                <div class="pricing-card reveal delay-100">
+                    <h3 class="plan-name">Starter</h3>
+                    <div class="price">$0<span>/mo</span></div>
+                    <p class="plan-desc">Perfect for side projects and learning.</p>
+                    <ul class="features-list">
+                        <li><i class="ph-bold ph-check"></i> 5k Tokens / month</li>
+                        <li><i class="ph-bold ph-check"></i> Community Support</li>
+                        <li><i class="ph-bold ph-check"></i> 1 Project</li>
+                        <li><i class="ph-bold ph-check"></i> Basic Analytics</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-full">Get Started</a>
+                </div>
+
+                <!-- Plan 2 (Popular) -->
+                <div class="pricing-card popular reveal delay-200">
+                    <div class="popular-tag">Most Popular</div>
+                    <h3 class="plan-name">Pro</h3>
+                    <div class="price">$49<span>/mo</span></div>
+                    <p class="plan-desc">For growing startups and teams.</p>
+                    <ul class="features-list">
+                        <li><i class="ph-bold ph-check"></i> 1M Tokens / month</li>
+                        <li><i class="ph-bold ph-check"></i> Priority Email Support</li>
+                        <li><i class="ph-bold ph-check"></i> Unlimited Projects</li>
+                        <li><i class="ph-bold ph-check"></i> Advanced Analytics</li>
+                        <li><i class="ph-bold ph-check"></i> Fine-tuning Access</li>
+                    </ul>
+                    <a href="#" class="btn btn-primary btn-full">Start Free Trial</a>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="pricing-card reveal delay-300">
+                    <h3 class="plan-name">Business</h3>
+                    <div class="price">$199<span>/mo</span></div>
+                    <p class="plan-desc">For large scale production needs.</p>
+                    <ul class="features-list">
+                        <li><i class="ph-bold ph-check"></i> 10M Tokens / month</li>
+                        <li><i class="ph-bold ph-check"></i> 24/7 Dedicated Support</li>
+                        <li><i class="ph-bold ph-check"></i> Custom SLAs</li>
+                        <li><i class="ph-bold ph-check"></i> SSO & SAML</li>
+                        <li><i class="ph-bold ph-check"></i> On-premise Options</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline btn-full">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+        <div class="container max-w-med">
+            <div class="section-header reveal">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>How does the free tier work?</span>
+                        <i class="ph-bold ph-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our free tier gives you a generous monthly allowance of tokens to build and test your ideas.
+                            No credit card is required to get started.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal delay-100">
+                    <button class="faq-question">
+                        <span>Can I cancel my subscription anytime?</span>
+                        <i class="ph-bold ph-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes, you can cancel your subscription at any time. Your access will continue until the end of
+                            your current billing period.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal delay-200">
+                    <button class="faq-question">
+                        <span>Do you offer enterprise custom plans?</span>
+                        <i class="ph-bold ph-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. We offer tailored enterprise agreements with custom limits, dedicated support,
+                            and on-premise deployment options.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal delay-300">
+                    <button class="faq-question">
+                        <span>Is my data secure?</span>
+                        <i class="ph-bold ph-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Security is our top priority. We are SOC2 Type II compliant and use bank-grade encryption for
+                            all data in transit and at rest. We do not use your data to train our models.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-col">
+                <a href="#" class="logo">
+                    <i class="ph-fill ph-brain"></i>
+                    <span>Nebula AI</span>
+                </a>
+                <p class="footer-desc">
+                    Empowering the next generation of visionary builders with cutting-edge artificial intelligence.
+                </p>
+                <div class="social-links">
+                    <a href="#"><i class="ph-fill ph-twitter-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-github-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-discord-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-linkedin-logo"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links-grid">
+                <div class="footer-group">
+                    <h4>Product</h4>
+                    <a href="#">Features</a>
+                    <a href="#">Integrations</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Changelog</a>
+                </div>
+                <div class="footer-group">
+                    <h4>Resources</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">API Reference</a>
+                    <a href="#">Community</a>
+                    <a href="#">Blog</a>
+                </div>
+                <div class="footer-group">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Legal</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2024 Nebula AI Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="three-scene.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
